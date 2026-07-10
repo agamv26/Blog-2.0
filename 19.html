@@ -1,0 +1,155 @@
+<html>
+<head>
+<style>
+	#card{
+    width:1000px;
+	height: 200px;
+    margin:40px auto;
+    padding:30px;
+    background:rgba(255,255,255,.95);
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,3);
+    }
+	#card:active {
+	transform: translate(-25px, 50px);
+	}
+	#card:hover{
+    transform:translateY(-10px) scale(1.02);
+    box-shadow:0 20px 40px rgba(0,0,0,.5);
+}
+h1{
+    text-align:center;
+    color:#000000;
+    transition:letter-spacing .5s ease;
+}
+ /* 2. UPGRADED: Grid Layout for "Guaranteed" features */
+    .grid-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        list-style: none;
+        margin-bottom: 30px;
+    }
+    .grid-list li {
+        background: #f7f7f7;
+        border: 1px solid #e5e5e5;
+        padding: 10px 18px;
+        border-radius: 30px;
+        font-size: 0.9rem;
+        font-weight: 500;
+        margin: 0;
+        transition: all 0.3s ease;
+    }
+    .grid-list li:hover {
+        background: #8B0000;
+        color: #fff;
+        transform: translateY(-3px);
+        border-color: #8B0000;
+    }
+
+h1:hover{
+    letter-spacing:4px;
+}
+h2{
+    color:#000000;
+}
+
+p{
+    color:#000000;
+    line-height:1.6;
+}
+
+li{
+    margin:10px 0;
+    transition:transform .3s ease,color .3s ease;
+}
+.rightalign {
+text-align: right;
+}
+
+li:hover{
+    transform:translateX(10px);
+    color:#8B0000;
+}
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+button{
+    display:block;
+    margin:30px auto 0;
+    background:#8B0000;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    border-radius:8px;
+    font-size:18px;
+    cursor:pointer;
+    transition:background .3s ease, transform .2s ease;
+}
+	.box1 {
+	background-image: url('https://images.wallpapersden.com/image/download/ocean-sunset-photography_a25maWmUmZqaraWkpJRmbmdlrWZnZWU.jpg');
+	background-repeat:no-repeat;
+	height: 1920px;
+	width: 1900px;
+	background: rgba(0, 0, 0, 0.5)
+	border: 1px solid;
+	margin-bottom: 10px;
+	}
+	h1 {
+	width: 100%;
+	background-color: #3498db;
+	padding: 10px 0;
+	text-align: center;
+	color: #fff;
+	}
+	section {
+	margin-bottom: 40px;
+	}
+</style>
+</head>
+<body>
+<div class="box1">
+<section>
+<h1>Chef's Kiss</h1>
+<h2>About Us</h2>
+<p>Welcome to Your Chef's Kiss, where quality is our #1 priority</p>
+<div id="fixed">
+Contact Us: ChefsKiss@hotmail.com | Phone : 1800-Chef's Kiss
+</div>
+<h2><strong>Guaranteed at Our Michelin Star Restaurant</strong> </h2>
+<ul>
+    <li>Fresh, Gourmet Cuisine</li>
+    <li>Quality Ingredients in Every Dish</li>
+    <li>Warm & Elegant Dining Experience</li>
+    <li>Chef-Crafted Signature Meals</li>
+    <li>Dine-In, Takeout & Catering Available</li>
+    <li>Exceptional Service Every Visit</li>
+</ul>
+<div id="card">
+<h3>Some selections we have</h3>
+<ul>
+  <li>Truffle-Infused Wild Mushroom Risotto</li>
+  <li>Seared Duck Breast with Cherry Gastrique</li>
+  <li>Lobster Ravioli in Saffron Cream Sauce</li>
+  <li>Wagyu Beef Carpaccio with Parmesan Shavings</li>
+  <li>Pan-Seared Scallops with Lemon Beurre Blanc</li>
+  <li>Herb-Crusted Rack of Lamb with Rosemary Jus</li>
+  <li>Dark Chocolate Mousse with Raspberry Coulis</li>
+</ul>
+</div>
+<div class = "rightalign">
+<h2>A Dining Experience You'll Love</h2>
+<p>
+   
+</p>
+</div>
+</body>
+</html>
